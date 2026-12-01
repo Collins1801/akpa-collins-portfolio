@@ -34,17 +34,16 @@ The design features a modern dark interface, carefully selected colours, interac
 📂 Project Structure
 
 akpa-collins-portfolio/
-│
+├── images/
+│ └── image1.jpg
 ├── index.html
 ├── style.css
 ├── script.js
-│
-└── images/
-    └── image1.jpg
+└── README.md
 
 🚀 Getting Started
 
-To run this project locally:
+Follow these steps to run the project locally.
 
 1. Clone the repository
 
@@ -52,7 +51,11 @@ git clone https://github.com/Collins1801/akpa-collins-portfolio.git
 
 2. Open the project folder
 
-3. Open "index.html" in your browser.
+cd akpa-collins-portfolio
+
+3. Launch the website
+
+Open "index.html" in your browser.
 
 You can also open the folder in Visual Studio Code and use the Live Server extension.
 

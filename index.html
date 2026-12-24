@@ -1,10 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Akpa, Collins — Creative Developer building meaningful digital experiences.">
-    <title>Akpa, Collins | Creative Developer</title>
+
+    <meta
+        name="description"
+        content="Akpa, Collins is a frontend developer and digital product builder focused on creating functional, user-centered web applications."
+    >
+
+    <meta name="author" content="Akpa, Collins">
+    <meta name="theme-color" content="#F5F4F0">
+
+    <title>Akpa, Collins — Frontend Developer & Digital Product Builder</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -13,567 +30,940 @@
 
     <div class="page-loader" id="pageLoader">
         <div class="loader-content">
-            <div class="loader-initials">A <span>C</span></div>
-            <p>CREATING DIGITAL EXPERIENCES</p>
+            <span class="loader-logo">AC.</span>
             <div class="loader-track">
                 <div class="loader-progress"></div>
             </div>
         </div>
     </div>
 
-    <header class="header">
-        <nav class="navbar">
-            <a href="#" class="logo">AKPA<span>.</span></a>
+    <header class="header" id="header">
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#work">Work</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#toolkit">ToolKit</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <button class="menu-toggle"
-            type="button"
-            aria-label="open navigation menu"
-            aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+        <div class="container header-container">
 
-            <a href="#contact" class="nav-button">Let's Talk ↗</a>
-        </nav>
+            <a href="#home" class="logo" aria-label="Akpa Collins home">
+                AC<span>.</span>
+            </a>
+
+            <nav class="navigation" id="navigation" aria-label="Main navigation">
+
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#work" class="nav-link">Selected Work</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#expertise" class="nav-link">Expertise</a>
+                <a href="#contact" class="nav-link">Contact</a>
+
+            </nav>
+
+            <a href="#contact" class="header-cta">
+                Let's Talk
+                <span class="cta-arrow">&nearr;</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navigation"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
     </header>
 
     <main>
-        <section class="hero" id="home">
-            <div class="hero-content">
-                <p class="hero-label">CREATIVE DEVELOPER · DIGITAL CREATOR</p>
 
-                <h1>
-                    I turn ideas into
-                    <span>digital experiences.</span>
-                </h1>
+        <section class="hero section" id="home">
 
-                <p class="hero-description">
-                    I'm Akpa, Collins. I create meaningful, interactive
-                    and visually engaging digital experiences through
-                    creativity and code.
-                </p>
+            <div class="container hero-container">
 
-                <div class="hero-buttons">
-                    <a href="#work" class="primary-button">Explore My Work ↗</a>
-                    <a href="#about" class="secondary-button">More About Me</a>
-                </div>
-            </div>
+                <div class="hero-content">
 
-            <div class="hero-visual">
-                <div class="visual-glow"></div>
-                <div class="visual-circle circle-one"></div>
-                <div class="visual-circle circle-two"></div>
+                    <div class="availability">
+                        <span class="availability-dot"></span>
+                        Frontend Development & Digital Products
+                    </div>
 
-                <div class="visual-text">
-                    <span>DESIGN</span>
-                    <span>DEVELOP</span>
-                    <span>CREATE</span>
-                </div>
-            </div>
-        </section>
-
-        <section class="work" id="work">
-            <section class="work" id="work">
-
-    <div class="section-heading">
-        <div>
-            <p class="section-label">A SELECTION OF MY WORK</p>
-            <h2>Ideas turned into <span>experiences.</span></h2>
-        </div>
-
-        <p class="section-description">
-            A collection of digital projects built through
-            creativity, experimentation and code.
-        </p>
-    </div>
-
-    <div class="project-grid">
-
-        <!-- FEATURED PROJECT -->
-
-       <article class="project-card featured-project">
-
-    <div class="project-preview street-signal-preview">
-
-        <div class="preview-top">
-            <span>STREET SIGNAL</span>
-            <span>01 / 03</span>
-        </div>
-
-        <div class="preview-content">
-            <span class="preview-label">COMMUNITY POWERED</span>
-            <h3>Better communities<br>start with a voice.</h3>
-            <p>Report. Monitor. Make a difference.</p>
-
-            <a
-                href="https://street-signal-138.pages.dev"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="preview-button"
-            >
-                Explore the platform ↗
-            </a>
-        </div>
-
-        <div class="preview-orb"></div>
-
-    </div>
-
-    <div class="project-info">
-
-        <div>
-            <span class="project-category">CIVIC TECH · WEB DEVELOPMENT</span>
-            <h3>STREET SIGNAL</h3>
-            <p>
-                A community issue reporting platform designed
-                to help people report and track local problems.
-            </p>
-        </div>
-
-        <a
-            href="https://street-signal-6p37.netlify.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="project-link"
-            aria-label="View live Street Signal project"
-        >
-            ↗
-        </a>
-
-    </div>
-
-    <div class="project-tags">
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
-        <span>Local Storage</span>
-    </div>
-
-    <a
-        href="https://github.com/Collins1801/street-signal"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="project-github-link"
-    >
-        View Source Code on GitHub ↗
-    </a>
-
-</article>
-
-
-        <!-- FUTURE PROJECT SLOT -->
-
-        <article class="project-card upcoming-project">
-
-            <div class="upcoming-preview">
-
-                <div class="upcoming-icon">✳</div>
-
-                <span>THE NEXT CHAPTER</span>
-
-                <h3>Something<br>new is coming.</h3>
-
-                <p>
-                    More ideas. More experiments.
-                    More meaningful digital experiences.
-                </p>
-
-                <div class="upcoming-line"></div>
-
-            </div>
-
-            <div class="project-info">
-
-                <div>
-                    <span class="project-category">EXPERIMENTS · IN DEVELOPMENT</span>
-                    <h3>COMING SOON</h3>
-                    <p>
-                        Exploring new ideas and pushing my
-                        creative development skills further.
+                    <p class="hero-eyebrow">
+                        HELLO, I'M AKPA COLLINS
                     </p>
+
+                    <h1 class="hero-title">
+                        I build digital
+                        experiences that
+                        <span>solve real problems.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        I develop functional, user-focused web applications
+                        with a strong emphasis on clean interfaces,
+                        practical solutions, and thoughtful implementation.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a href="#work" class="button button-primary">
+                            Explore My Work
+                            <span class="button-arrow">&nearr;</span>
+                        </a>
+
+                        <a href="#contact" class="button button-secondary">
+                            Get In Touch
+                        </a>
+
+                    </div>
+
+                    <div class="hero-footer">
+
+                        <span>BASED IN NIGERIA</span>
+
+                        <div class="hero-socials">
+
+                            <a
+                                href="https://github.com/Collins1801"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                GitHub
+                            </a>
+
+                            <a
+                                href="https://www.linkedin.com/in/collins-akpa-28619731b/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                LinkedIn
+                            </a>
+
+                        </div>
+
+                    </div>
+
                 </div>
 
-                <span class="project-link">✳</span>
+                <div class="hero-visual">
+
+                    <div class="hero-visual-frame">
+
+                        <div class="visual-topbar">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+
+                            <p>BUILDING DIGITAL PRODUCTS</p>
+                        </div>
+
+                        <div class="visual-main">
+
+                            <div class="visual-index">
+                                <span>01 / 03</span>
+                                <span>DEVELOPER PROFILE</span>
+                            </div>
+
+                            <div class="visual-monogram">
+                                A<span>C</span>
+                            </div>
+
+                            <div class="visual-bottom">
+
+                                <div>
+                                    <span class="visual-label">FOCUS</span>
+                                    <p>Web Applications</p>
+                                </div>
+
+                                <div>
+                                    <span class="visual-label">APPROACH</span>
+                                    <p>Design & Function</p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="hero-floating-card">
+
+                        <span class="floating-card-icon">✳</span>
+
+                        <div>
+                            <p>DEVELOPMENT PHILOSOPHY</p>
+                            <span>Purposeful. Functional. Thoughtful.</span>
+                        </div>
+
+                    </div>
+
+                </div>
 
             </div>
 
-        </article>
-
-    </div>
-
-    <div class="work-footer">
-        <p>MORE PROJECTS. MORE POSSIBILITIES.</p>
-        <span>THE JOURNEY CONTINUES ↗</span>
-    </div>
-
-</section>
+            <div class="hero-scroll-indicator">
+                <span></span>
+                SCROLL TO EXPLORE
+            </div>
 
         </section>
 
-        <section class="about" id="about">
-            <section class="about" id="about">
+        <section class="work section" id="work">
 
-    <div class="about-container">
+            <div class="container">
 
-        <div class="about-heading">
-            <p class="section-label">A LITTLE ABOUT ME</p>
-            <h2>Behind the code is a mind full of <span>ideas.</span></h2>
-        </div>
+                <div class="section-heading">
 
-        <div class="about-content">
+                    <div>
 
-            <div class="about-text">
+                        <p class="section-eyebrow">
+                            SELECTED PROJECTS
+                        </p>
 
-                <p class="about-intro">
-                    Hello, I'm <span>Akpa, Collins.</span>
-                    A creative developer passionate about turning
-                    ideas into meaningful digital experiences.
-                </p>
+                        <h2 class="section-title">
+                            Work that makes<br>
+                            <span>an impact.</span>
+                        </h2>
 
-                <p>
-                    My journey into web development started with
-                    curiosity and a desire to understand how
-                    websites work. That curiosity has grown into
-                    a passion for creating digital products that
-                    combine thoughtful design with functional code.
-                </p>
+                    </div>
 
-                <p>
-                    I enjoy exploring new technologies, solving
-                    problems and continuously improving my
-                    development skills through practical projects.
-                </p>
+                    <p class="section-description">
+                        A selection of digital products and web applications
+                        built around real-world problems, usability,
+                        and practical functionality.
+                    </p>
 
-                <p>
-                    For me, great development isn't just about
-                    writing code. It's about creating experiences
-                    that are useful, intuitive and memorable.
-                </p>
-
-                <a href="#contact" class="about-button">
-                    Let's Connect <span>↗</span>
-                </a>
-
-            </div>
-
-            <div class="about-visual">
-
-                <div class="about-visual-glow"></div>
-
-                <div class="about-orbit orbit-one"></div>
-                <div class="about-orbit orbit-two"></div>
-
-                <div class="about-initials">
-                    <img src="images/image1.jpg" alt="Collins image" class="about-portrait">
                 </div>
 
-                <div class="about-caption">
-                    <span>CREATIVITY</span>
-                    <span>MEETS CODE</span>
+                <div class="project-grid">
+
+                    <article class="project-card project-card-featured">
+
+                        <a
+                            href="https://street-signal-138.pages.dev"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-visual street-signal-visual"
+                            aria-label="View Street Signal live website"
+                        >
+
+                            <div class="project-browser">
+
+                                <div class="browser-topbar">
+
+                                    <div class="browser-controls">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+
+                                    <span class="browser-label">
+                                        STREET SIGNAL
+                                    </span>
+
+                                    <span class="browser-number">
+                                        PROJECT 01
+                                    </span>
+
+                                </div>
+
+
+                                <div class="street-signal-interface">
+
+                                    <div class="signal-sidebar">
+
+                                        <div class="signal-brand">
+                                            SS<span>.</span>
+                                        </div>
+
+                                        <div class="signal-menu-item active">
+                                            <span class="signal-menu-icon">▦</span>
+                                            Dashboard
+                                        </div>
+
+                                        <div class="signal-menu-item">
+                                            <span class="signal-menu-icon">◎</span>
+                                            Reports
+                                        </div>
+
+                                        <div class="signal-menu-item">
+                                            <span class="signal-menu-icon">⌕</span>
+                                            Tracking
+                                        </div>
+
+                                    </div>
+
+
+                                    <div class="signal-dashboard">
+
+                                        <div class="signal-dashboard-header">
+
+                                            <div>
+                                                <span>COMMUNITY PLATFORM</span>
+                                                <h3>Street Signal</h3>
+                                            </div>
+
+                                            <span class="signal-avatar">SS</span>
+
+                                        </div>
+
+
+                                        <div class="signal-stat-grid">
+
+                                            <div class="signal-stat">
+                                                <span>Total Reports</span>
+                                                <strong>128</strong>
+                                                <small>Community submissions</small>
+                                            </div>
+
+                                            <div class="signal-stat">
+                                                <span>Resolved</span>
+                                                <strong>86</strong>
+                                                <small>Issues addressed</small>
+                                            </div>
+
+                                        </div>
+
+
+                                        <div class="signal-report-panel">
+
+                                            <div class="signal-panel-heading">
+                                                <strong>Recent Reports</strong>
+                                                <span>View All &rarr;</span>
+                                            </div>
+
+                                            <div class="signal-report-row">
+                                                <span class="report-indicator report-orange"></span>
+                                                <div>
+                                                    <strong>Road Maintenance</strong>
+                                                    <small>Community Infrastructure</small>
+                                                </div>
+                                                <span class="report-status pending">Pending</span>
+                                            </div>
+
+                                            <div class="signal-report-row">
+                                                <span class="report-indicator report-blue"></span>
+                                                <div>
+                                                    <strong>Waste Management</strong>
+                                                    <small>Environmental Issue</small>
+                                                </div>
+                                                <span class="report-status progress">In Progress</span>
+                                            </div>
+
+                                            <div class="signal-report-row">
+                                                <span class="report-indicator report-green"></span>
+                                                <div>
+                                                    <strong>Street Lighting</strong>
+                                                    <small>Public Infrastructure</small>
+                                                </div>
+                                                <span class="report-status resolved">Resolved</span>
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <span class="project-visual-link">
+                                VIEW LIVE PROJECT &nearr;
+                            </span>
+
+                        </a>
+
+
+                        <div class="project-details">
+
+                            <div class="project-meta">
+                                <span>01 / CIVIC TECHNOLOGY</span>
+                                <span>WEB APPLICATION</span>
+                            </div>
+
+                            <h3>Street Signal</h3>
+
+                            <p class="project-description">
+                                A community issue reporting platform that enables
+                                people to document local problems, track reports,
+                                and follow their progress toward resolution.
+                            </p>
+
+                            <div class="project-tags">
+
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+
+                            </div>
+
+                            <div class="project-links">
+
+                                <a
+                                    href="https://street-signal-138.pages.dev"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="project-link"
+                                >
+                                    Live Website
+                                    <span>&nearr;</span>
+                                </a>
+
+                                <a
+                                    href="https://github.com/Collins1801/street-signal"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="project-link project-link-secondary"
+                                >
+                                    GitHub Repository
+                                    <span>&nearr;</span>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <article class="project-card">
+
+                        <div class="project-visual inventra-visual">
+
+                            <div class="project-browser">
+
+                                <div class="browser-topbar">
+
+                                    <div class="browser-controls">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+
+                                    <span class="browser-label">
+                                        INVENTRA
+                                    </span>
+
+                                    <span class="browser-number">
+                                        PROJECT 02
+                                    </span>
+
+                                </div>
+
+
+                                <div class="inventra-interface">
+
+                                    <div class="inventra-sidebar">
+
+                                        <div class="inventra-brand">
+                                            inventra<span>.</span>
+                                        </div>
+
+                                        <div class="inventra-menu-item active">
+                                            Overview
+                                        </div>
+
+                                        <div class="inventra-menu-item">
+                                            Products
+                                        </div>
+
+                                        <div class="inventra-menu-item">
+                                            Inventory
+                                        </div>
+
+                                        <div class="inventra-menu-item">
+                                            Sales
+                                        </div>
+
+                                        <div class="inventra-menu-item">
+                                            Reports
+                                        </div>
+
+                                    </div>
+
+
+                                    <div class="inventra-dashboard">
+
+                                        <div class="inventra-heading">
+
+                                            <div>
+                                                <span>BUSINESS MANAGEMENT</span>
+                                                <h3>Inventory Overview</h3>
+                                            </div>
+
+                                            <span class="inventra-date">
+                                                Dashboard
+                                            </span>
+
+                                        </div>
+
+
+                                        <div class="inventra-stats">
+
+                                            <div class="inventra-stat">
+                                                <span>Total Products</span>
+                                                <strong>248</strong>
+                                                <div class="inventra-stat-line blue"></div>
+                                            </div>
+
+                                            <div class="inventra-stat">
+                                                <span>Total Sales</span>
+                                                <strong>₦845k</strong>
+                                                <div class="inventra-stat-line green"></div>
+                                            </div>
+
+                                            <div class="inventra-stat">
+                                                <span>Low Stock</span>
+                                                <strong>12</strong>
+                                                <div class="inventra-stat-line orange"></div>
+                                            </div>
+
+                                        </div>
+
+
+                                        <div class="inventra-table">
+
+                                            <div class="inventra-table-heading">
+                                                <strong>Recent Products</strong>
+                                                <span>Manage Products</span>
+                                            </div>
+
+                                            <div class="inventra-table-row">
+                                                <span class="inventra-product-icon blue-bg">P</span>
+                                                <div>
+                                                    <strong>Product Alpha</strong>
+                                                    <small>SKU-001</small>
+                                                </div>
+                                                <span class="inventra-stock">84 units</span>
+                                            </div>
+
+                                            <div class="inventra-table-row">
+                                                <span class="inventra-product-icon purple-bg">P</span>
+                                                <div>
+                                                    <strong>Product Beta</strong>
+                                                    <small>SKU-002</small>
+                                                </div>
+                                                <span class="inventra-stock">32 units</span>
+                                            </div>
+
+                                            <div class="inventra-table-row">
+                                                <span class="inventra-product-icon green-bg">P</span>
+                                                <div>
+                                                    <strong>Product Gamma</strong>
+                                                    <small>SKU-003</small>
+                                                </div>
+                                                <span class="inventra-stock">56 units</span>
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <span class="project-visual-label">
+                                INVENTORY MANAGEMENT SYSTEM
+                            </span>
+
+                        </div>
+
+
+                        <div class="project-details">
+
+                            <div class="project-meta">
+                                <span>02 / BUSINESS TECHNOLOGY</span>
+                                <span>MANAGEMENT SYSTEM</span>
+                            </div>
+
+                            <h3>Inventra</h3>
+
+                            <p class="project-description">
+                               A comprehensive inventory and sales management application built to help product-based businesses
+                               manage products, monitor stock levels, process sales, manage customers and suppliers, and track
+                               business performance through a centralized dashboard.
+                            </p>
+
+                            <div class="project-tags">
+
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+
+                            </div>
+
+                            <div class="project-links">
+
+                               <a href="https://inventra.collinsenya69.workers.dev" 
+                               target="_blank" rel="noopener noreferrer" class="project-link">
+                                    Live Website
+                                    <span>&nearr;</span>
+                               </a>
+
+                                <a
+                                    href="https://github.com/Collins1801/Inventra"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="project-link project-link-secondary"
+                                >
+                                    GitHub Repository
+                                    <span>&nearr;</span>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
                 </div>
 
-                <div class="about-coordinate">
-                    DIGITAL MINDSET / 001
+
+                <div class="work-footer">
+
+                    <p>
+                        More projects and development work on GitHub.
+                    </p>
+
+                    <a
+                        href="https://github.com/Collins1801"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="button button-secondary"
+                    >
+                        Explore GitHub
+                        <span>&nearr;</span>
+                    </a>
+
                 </div>
 
             </div>
 
-        </div>
-
-        <div class="about-bottom">
-
-            <div class="about-stat">
-                <span class="stat-number">01</span>
-                <span class="stat-label">CURIOUS MIND</span>
-            </div>
-
-            <div class="about-stat">
-                <span class="stat-number">02</span>
-                <span class="stat-label">CREATIVE THINKING</span>
-            </div>
-
-            <div class="about-stat">
-                <span class="stat-number">03</span>
-                <span class="stat-label">CONTINUOUS GROWTH</span>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
         </section>
 
-        <section class="toolkit" id="toolkit">
+        <section class="expertise section" id="expertise">
 
-    <div class="toolkit-container">
+            <div class="container">
 
-        <div class="toolkit-heading">
-            <div>
-                <p class="section-label">MY DIGITAL TOOLKIT</p>
-                <h2>Tools I use to bring <span>ideas to life.</span></h2>
+                <div class="section-heading">
+
+                    <div>
+
+                        <p class="section-eyebrow">
+                            TECHNICAL EXPERTISE
+                        </p>
+
+                        <h2 class="section-title">
+                            Turning ideas into<br>
+                            <span>working products.</span>
+                        </h2>
+
+                    </div>
+
+                    <p class="section-description">
+                        My focus is on building responsive interfaces,
+                        implementing application logic, and creating
+                        useful digital experiences.
+                    </p>
+
+                </div>
+
+
+                <div class="expertise-grid">
+
+                    <article class="expertise-card">
+
+                        <div class="expertise-card-top">
+                            <span class="expertise-number">01</span>
+                            <span class="expertise-icon">↗</span>
+                        </div>
+
+                        <h3>Frontend Development</h3>
+
+                        <p>
+                            Building responsive, accessible, and
+                            interactive web interfaces with attention
+                            to usability and visual consistency.
+                        </p>
+
+                        <div class="expertise-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                    </article>
+
+                    <article class="expertise-card">
+
+                        <div class="expertise-card-top">
+                            <span class="expertise-number">02</span>
+                            <span class="expertise-icon">⌘</span>
+                        </div>
+
+                        <h3>Application Development</h3>
+
+                        <p>
+                            Implementing user interactions, application
+                            logic, data handling, validation, and
+                            functional workflows.
+                        </p>
+
+                        <div class="expertise-tags">
+                            <span>DOM Manipulation</span>
+                            <span>Data Handling</span>
+                            <span>Web Storage</span>
+                        </div>
+
+                    </article>
+
+                    <article class="expertise-card">
+
+                        <div class="expertise-card-top">
+                            <span class="expertise-number">03</span>
+                            <span class="expertise-icon">◈</span>
+                        </div>
+
+                        <h3>Digital Product Thinking</h3>
+
+                        <p>
+                            Translating practical problems into
+                            structured digital solutions with clear
+                            interfaces and purposeful functionality.
+                        </p>
+
+                        <div class="expertise-tags">
+                            <span>UI Structure</span>
+                            <span>Responsive Design</span>
+                            <span>Usability</span>
+                        </div>
+
+                    </article>
+
+                    <article class="expertise-card">
+
+                        <div class="expertise-card-top">
+                            <span class="expertise-number">04</span>
+                            <span class="expertise-icon">⌁</span>
+                        </div>
+
+                        <h3>Development Workflow</h3>
+
+                        <p>
+                            Organizing code, managing project files,
+                            tracking development progress, and
+                            maintaining version-controlled work.
+                        </p>
+
+                        <div class="expertise-tags">
+                            <span>Git</span>
+                            <span>GitHub</span>
+                            <span>Deployment</span>
+                        </div>
+
+                    </article>
+
+
+                </div>
+
             </div>
-
-            <p class="toolkit-description">
-                The technologies and tools I'm exploring and using
-                to create functional, engaging and meaningful
-                digital experiences.
-            </p>
-        </div>
-
-        <div class="toolkit-grid">
-
-            <!-- FRONTEND DEVELOPMENT -->
-
-            <article class="toolkit-card">
-
-                <div class="toolkit-card-top">
-                    <span class="toolkit-number">01</span>
-                    <span class="toolkit-symbol">&lt;/&gt;</span>
-                </div>
-
-                <p class="toolkit-category">CORE TECHNOLOGY</p>
-                <h3>Frontend Development</h3>
-                <p class="toolkit-card-description">
-                    Building the structure, appearance and
-                    interactive behaviour of websites.
-                </p>
-
-                <div class="technology-list">
-                    <div class="technology-item">
-                        <span class="tech-icon html-icon">5</span>
-                        <div>
-                            <strong>HTML5</strong>
-                            <small>Web structure</small>
-                        </div>
-                    </div>
-
-                    <div class="technology-item">
-                        <span class="tech-icon css-icon">3</span>
-                        <div>
-                            <strong>CSS3</strong>
-                            <small>Styling & layouts</small>
-                        </div>
-                    </div>
-
-                    <div class="technology-item">
-                        <span class="tech-icon js-icon">JS</span>
-                        <div>
-                            <strong>JavaScript</strong>
-                            <small>Interactive experiences</small>
-                        </div>
-                    </div>
-                </div>
-
-            </article>
-
-
-            <!-- DEVELOPMENT TOOLS -->
-
-            <article class="toolkit-card">
-
-                <div class="toolkit-card-top">
-                    <span class="toolkit-number">02</span>
-                    <span class="toolkit-symbol">✳</span>
-                </div>
-
-                <p class="toolkit-category">MY WORKSPACE</p>
-                <h3>Development Tools</h3>
-                <p class="toolkit-card-description">
-                    Tools that support my coding workflow,
-                    organisation and development process.
-                </p>
-
-                <div class="technology-list">
-                    <div class="technology-item">
-                        <span class="tech-icon vscode-icon">VS</span>
-                        <div>
-                            <strong>VS Code</strong>
-                            <small>Code editor</small>
-                        </div>
-                    </div>
-
-                    <div class="technology-item">
-                        <span class="tech-icon git-icon">G</span>
-                        <div>
-                            <strong>Git</strong>
-                            <small>Version control</small>
-                        </div>
-                    </div>
-
-                    <div class="technology-item">
-                        <span class="tech-icon github-icon">GH</span>
-                        <div>
-                            <strong>GitHub</strong>
-                            <small>Code collaboration</small>
-                        </div>
-                    </div>
-                </div>
-
-            </article>
-
-
-            <!-- CURRENT LEARNING -->
-
-            <article class="toolkit-card learning-card">
-
-                <div class="toolkit-card-top">
-                    <span class="toolkit-number">03</span>
-                    <span class="toolkit-symbol">↗</span>
-                </div>
-
-                <p class="toolkit-category">ALWAYS EVOLVING</p>
-                <h3>Currently Exploring</h3>
-                <p class="toolkit-card-description">
-                    Continuously expanding my knowledge and
-                    developing stronger technical skills.
-                </p>
-
-                <div class="learning-list">
-
-                    <div class="learning-item">
-                        <span class="learning-dot"></span>
-                        <div>
-                            <strong>Advanced JavaScript</strong>
-                            <small>Deepening my fundamentals</small>
-                        </div>
-                    </div>
-
-                    <div class="learning-item">
-                        <span class="learning-dot"></span>
-                        <div>
-                            <strong>Responsive Design</strong>
-                            <small>Building across screen sizes</small>
-                        </div>
-                    </div>
-
-                    <div class="learning-item">
-                        <span class="learning-dot"></span>
-                        <div>
-                            <strong>Modern Web Development</strong>
-                            <small>Exploring new techniques</small>
-                        </div>
-                    </div>
-
-                </div>
-
-            </article>
-
-        </div>
-
-        <div class="toolkit-footer">
-            <span>LEARN. BUILD. IMPROVE. REPEAT.</span>
-            <span>SKILLS IN PROGRESS <span class="footer-dot">●</span></span>
-        </div>
-
-    </div>
-
-</section>
-
-
-        <section class="contact" id="contact">
-            
-<section class="contact" id="contact">
-
-    <div class="contact-container">
-
-        <div class="contact-top">
-            <p class="section-label">HAVE A PROJECT IN MIND?</p>
-            <span class="contact-index">LET'S CONNECT / 001</span>
-        </div>
-
-        <div class="contact-heading">
-            <h2>
-                Have an idea?
-                <span>Let's make it happen.</span>
-            </h2>
-
-            <p>
-                I'm always open to meaningful conversations,
-                creative collaborations and exciting opportunities.
-                Let's build something worth talking about.
-            </p>
-        </div>
-
-        <a href="mailto:collinsenya69@gmail.com"
-           class="contact-email-button">
-            <span>Start a conversation</span>
-            <span class="contact-arrow">↗</span>
-        </a>
-
-        <div class="contact-email">
-            <span>OR REACH ME DIRECTLY</span>
-            <a href="mailto:collinsenya69@gmail.com">
-                collinsenya69@gmail.com
-            </a>
-        </div>
-
-        <div class="contact-bottom">
-
-            <div class="contact-availability">
-                <span class="availability-dot"></span>
-                OPEN TO OPPORTUNITIES
-            </div>
-
-            <div class="contact-socials">
-                <span>FOLLOW MY JOURNEY</span>
-
-                <a href="https://github.com/Collins1801"
-                   target="_blank"
-                   rel="noopener noreferrer">GitHub ↗</a>
-
-                <a href="https://www.linkedin.com/in/collins-akpa-28619731b/"
-                   target="_blank"
-                   rel="noopener noreferrer">LinkedIn ↗</a>
-
-                <a href="https://x.com/"
-                   target="_blank"
-                   rel="noopener noreferrer">X ↗</a>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<footer class="footer">
-
-    <div class="footer-container">
-
-        <a href="#home" class="footer-logo">
-            AKPA<span>.</span>
-        </a>
-
-        <p>
-            Designed with intention. Built with code.
-        </p>
-
-        <a href="#home" class="footer-back">
-            BACK TO TOP ↑
-        </a>
-
-    </div>
-
-    <div class="footer-copyright">
-        <span>© <span id="currentYear"></span> AKPA, COLLINS. ALL RIGHTS RESERVED.</span>
-        <span>MADE TO CREATE. BUILT TO EVOLVE.</span>
-    </div>
-
-</footer>
-
 
         </section>
+
+        <section class="about section" id="about">
+
+            <div class="container about-container">
+
+
+                <div class="about-visual">
+
+                    <div class="about-image-frame">
+
+                    <div class="about-image-placeholder">
+                        <img
+                            src="images/image.jpg"
+                            alt="Akpa Collins"
+                            class="about-profile-image">
+                        </div>
+
+                        <div class="about-image-caption">
+                            AKPA, COLLINS
+                            <span>DEVELOPER & PRODUCT BUILDER</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="about-content">
+
+                    <p class="section-eyebrow">
+                        A LITTLE ABOUT ME
+                    </p>
+
+                    <h2 class="section-title">
+                        I believe good software should be
+                        <span>useful, thoughtful, and built to last.</span>
+                    </h2>
+
+                    <p class="about-description">
+                        I'm Akpa Collins, a frontend developer focused on
+                        creating practical web applications and digital
+                        experiences that address real problems.
+                    </p>
+
+                    <p class="about-description">
+                        My approach combines technical learning,
+                        problem solving, and a genuine interest in how
+                        people interact with digital products.
+                    </p>
+
+                    <p class="about-description">
+                        I'm continuously improving my development skills,
+                        expanding my technical knowledge, and building
+                        projects that demonstrate practical application
+                        of what I learn.
+                    </p>
+
+
+                    <div class="about-details">
+
+                        <div class="about-detail">
+                            <span>EDUCATION</span>
+                            <p>B.Sc. Environmental Education</p>
+                            <small>University of Calabar · 2025</small>
+                        </div>
+
+                        <div class="about-detail">
+                            <span>CURRENT FOCUS</span>
+                            <p>Frontend & Application Development</p>
+                        </div>
+
+                    </div>
+
+
+                    <a href="#contact" class="button button-primary">
+                        Let's Connect
+                        <span>&nearr;</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="contact section" id="contact">
+
+            <div class="container">
+
+                <div class="contact-container">
+
+
+                    <div class="contact-content">
+
+                        <p class="section-eyebrow">
+                            LET'S CONNECT
+                        </p>
+
+                        <h2 class="contact-title">
+                            Have a project in mind?
+                            <span>Let's build something meaningful.</span>
+                        </h2>
+
+                        <p class="contact-description">
+                            I'm open to opportunities, collaborations,
+                            and conversations about building useful
+                            digital products.
+                        </p>
+
+                        <a
+                            href="mailto:collinsenya69@gmail.com"
+                            class="contact-email"
+                        >
+                            collinsenya69@gmail.com
+                            <span>&nearr;</span>
+                        </a>
+
+                    </div>
+
+
+                    <div class="contact-links">
+
+                        <a
+                            href="https://github.com/Collins1801"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="contact-link"
+                        >
+                            <span>GitHub</span>
+                            <span>&nearr;</span>
+                        </a>
+
+                        <a
+                            href="https://www.linkedin.com/in/collins-akpa-28619731b/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="contact-link"
+                        >
+                            <span>LinkedIn</span>
+                            <span>&nearr;</span>
+                        </a>
+
+                        <a
+                            href="https://x.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="contact-link"
+                        >
+                            <span>X / Twitter</span>
+                            <span>&nearr;</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
     </main>
 
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <a href="#home" class="footer-logo">
+                AC<span>.</span>
+            </a>
+
+            <p class="footer-text">
+                Thoughtfully built. Purposefully designed.
+            </p>
+
+            <p class="footer-copyright">
+                &copy; <span id="currentYear">2026</span> Akpa, Collins.
+                All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <button
+        class="back-to-top"
+        id="backToTop"
+        aria-label="Back to top"
+    >
+        &uarr;
+    </button>
+
     <script src="script.js"></script>
+
 </body>
+
 </html>
+
